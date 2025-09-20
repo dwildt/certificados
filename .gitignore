@@ -47,7 +47,7 @@ Thumbs.db
 *.log
 
 # Application binary
-vibe-certificados
+certificados
 
 # Generated certificates (if stored locally)
 certificates/

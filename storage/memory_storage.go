@@ -3,7 +3,7 @@ package storage
 import (
 	"errors"
 	"sync"
-	"vibe-certificados/models"
+	"certificados/models"
 )
 
 // MemoryStorage provides in-memory storage for certificates and templates

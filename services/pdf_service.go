@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os/exec"
 	"strings"
-	"vibe-certificados/models"
+	"certificados/models"
 	"github.com/jung-kurt/gofpdf"
 )
 

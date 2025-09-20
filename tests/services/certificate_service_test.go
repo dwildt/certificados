@@ -3,9 +3,9 @@ package services_test
 import (
 	"strings"
 	"testing"
-	"vibe-certificados/models"
-	"vibe-certificados/services"
-	"vibe-certificados/storage"
+	"certificados/models"
+	"certificados/services"
+	"certificados/storage"
 )
 
 func TestCertificateService_CreateCertificate(t *testing.T) {

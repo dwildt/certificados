@@ -3,7 +3,7 @@ package models_test
 import (
 	"testing"
 	"time"
-	"vibe-certificados/models"
+	"certificados/models"
 )
 
 func TestNewCertificate(t *testing.T) {

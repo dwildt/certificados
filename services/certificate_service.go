@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 	"time"
-	"vibe-certificados/models"
-	"vibe-certificados/storage"
+	"certificados/models"
+	"certificados/storage"
 )
 
 // CertificateService handles certificate-related operations

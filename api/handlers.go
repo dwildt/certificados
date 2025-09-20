@@ -3,8 +3,8 @@ package api
 import (
 	"net/http"
 	"strings"
-	"vibe-certificados/models"
-	"vibe-certificados/services"
+	"certificados/models"
+	"certificados/services"
 
 	"github.com/gin-gonic/gin"
 )

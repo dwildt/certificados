@@ -7,7 +7,7 @@ Este é um projeto Go que implementa uma API REST para geração de certificados
 ## Arquitetura do Projeto
 
 ```
-vibe-certificados/
+certificados/
 ├── main.go                    # Entrada principal da aplicação
 ├── go.mod                     # Dependências do Go
 ├── api/
@@ -64,10 +64,10 @@ go test ./services/
 ### Build de Produção
 ```bash
 # Build executável
-go build -o vibe-certificados main.go
+go build -o certificados main.go
 
 # Executar binário
-./vibe-certificados
+./certificados
 ```
 
 ## Endpoints da API

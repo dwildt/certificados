@@ -2,9 +2,9 @@ package main
 
 import (
 	"log"
-	"vibe-certificados/api"
-	"vibe-certificados/services"
-	"vibe-certificados/storage"
+	"certificados/api"
+	"certificados/services"
+	"certificados/storage"
 
 	"github.com/gin-gonic/gin"
 )

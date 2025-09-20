@@ -5,8 +5,8 @@ import (
 	"errors"
 	"html/template"
 	"time"
-	"vibe-certificados/models"
-	"vibe-certificados/storage"
+	"certificados/models"
+	"certificados/storage"
 )
 
 // TemplateService handles template-related operations

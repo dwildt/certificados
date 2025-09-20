@@ -1,4 +1,4 @@
-module vibe-certificados
+module certificados
 
 go 1.24.6
 

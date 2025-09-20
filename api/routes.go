@@ -32,7 +32,7 @@ func SetupRoutes(r *gin.Engine, handlers *Handlers) {
 	api.GET("/health", func(c *gin.Context) {
 		c.JSON(200, gin.H{
 			"status":  "ok",
-			"service": "vibe-certificados",
+			"service": "certificados",
 		})
 	})
 }
